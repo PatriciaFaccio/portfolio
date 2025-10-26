@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio de Patrícia Faccio</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Patrícia Garcia Faccio</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre Mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <button id="temaBtn">🌙</button>
+  </header>
+
+  <main>
+    <!-- Seção Sobre Mim -->
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Olá! Sou <strong>Patrícia Garcia Faccio</strong>, estudante de Banco de Dados e apaixonada por tecnologia. 
+      Estou sempre buscando aprender mais sobre desenvolvimento web e soluções criativas. 
+      Gosto de desafios, de aprender novas linguagens e de transformar ideias em código.</p>
+      <p>Nos momentos livres, adoro ler, caminhar e estar com minha família.</p>
+    </section>
+
+    <!-- Seção Formação -->
+    <section id="formacao">
+      <h2>Formação</h2>
+      <ul>
+        <li><strong>Graduação:</strong> Banco de Dados (Em andamento), Análise e Desenvolvimento de Sistemas – UNINTER</li>
+        <li><strong>Cursos complementares:</strong>Programação sem Código (N8N e Bubble), Inteligência Artificial, ChatGPT como criar prompts, Scrum, OKR.</li>
+        <li><strong>Idiomas:</strong> Português (nativo) | Inglês (básico em aprendizado)</li>
+      </ul>
+    </section>
+
+    <!-- Seção Portfólio -->
+    <section id="portfolio">
+      <h2>Portfólio</h2>
+      <div class="projetos">
+        <article>
+          <h3>Projeto 1 - Site Pessoal</h3>
+          <p>Meu primeiro site com HTML, CSS e JavaScript. Desenvolvido para demonstrar meus conhecimentos iniciais em desenvolvimento web.</p>
+          <a href="#">Ver Projeto</a>
+        </article>
+
+        <article>
+          <h3>Projeto 2 - Aplicativo de Tarefas</h3>
+          <p>Aplicativo simples de lista de tarefas, criado com foco em lógica de programação e manipulação do DOM.</p>
+          <a href="#">Ver Projeto</a>
+        </article>
+
+        <article>
+          <h3>Projeto 3 - Dashboard de Dados</h3>
+          <p>Projeto de estudo sobre visualização de dados e integração com APIs (em andamento).</p>
+          <a href="#">Ver Projeto</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+      <h2>Contato</h2>
+      <form id="form-contato">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required />
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem" required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Patrícia Faccio — Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
